@@ -1,4 +1,4 @@
-function sortArrayByProperty<T>(array: T[], property: string) {
+function sortArrayByProperty<T extends Record<string, any>>(array: T[], property: keyof T) {
   let trueArrays: T[] = []
   let falseArrays: T[] = []
 

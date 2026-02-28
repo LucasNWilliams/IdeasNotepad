@@ -5,7 +5,7 @@ const SettingsUrl = 'Settings'
 
 const GetSettings = async () => {
   const url = SettingsUrl
-  return await crud.GetLocalStorageObject(url)
+  return await crud.GetLocalStorageObject<ISettings>(url)
 }
 
 // const CreateSettings = async (settings: ISettings) => {

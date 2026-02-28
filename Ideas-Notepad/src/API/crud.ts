@@ -25,7 +25,7 @@ function GetSingleLocalStorage<T>(storageKey: string, id: string): Promise<T> {
   })
 }
 
-function GetLocalStorageObject<T>(storageKey: string) {
+function GetLocalStorageObject<T>(storageKey: string): Promise<T> {
   return new Promise((resolve) => {
     if (localStorage.getItem(storageKey) == null) {
       void SetLocalStorage<T>(storageKey, {} as T)

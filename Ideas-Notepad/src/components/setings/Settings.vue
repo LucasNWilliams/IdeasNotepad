@@ -24,7 +24,7 @@ let settings = ref<ISettings>({
   spellcheckTextArea: false
 })
 
-watch(settings.value, (newSettings) => {
+watch(settings.value, (newSettings: ISettings) => {
   updateSettings(newSettings)
 })
 
